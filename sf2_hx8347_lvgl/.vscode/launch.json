@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug SmartFusion2 (Flash & Debug eNVM)",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}/build/sf2_hx8347_lvgl.elf",
+            "request": "launch",
+            "type": "cortex-debug",
+            "runToEntryPoint": "main",
+            "servertype": "openocd",
+            "serverpath": "C:/Microchip/SoftConsole-v2022.2-RISC-V/openocd/bin/openocd.exe",
+            "gdbPath": "C:/Tools/xpack-arm-none-eabi-gcc-15.2.1-1.1/bin/arm-none-eabi-gdb.exe",
+            "searchDir": [
+                "C:/Microchip/SoftConsole-v2022.2-RISC-V/openocd/share/openocd/scripts"
+            ],
+            "openOCDPreConfigLaunchCommands": [
+                "set DEVICE M2S010"
+            ],
+            "configFiles": [
+                "board/microsemi-cortex-m3.cfg"
+            ],
+            "preLaunchTask": "CMake Build",
+            "overrideLaunchCommands": [
+                "monitor reset init",
+                "load",
+                "monitor reset init"
+            ]
+        }
+    ]
+}
