@@ -1,0 +1,3 @@
+[submodule "sf2_hx8347_lvgl/lvgl"]
+	path = sf2_hx8347_lvgl/lvgl
+	url = https://github.com/lvgl/lvgl.git
