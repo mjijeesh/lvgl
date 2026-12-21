@@ -7,7 +7,6 @@ build/
 *.map
 
 # Embedded LVGL git repo (if cloned rather than added as a submodule)
-sf2_hx8347_lvgl/lvgl/
 
 # Temporary downloaded archives/repos
 CMSIS_5/
